@@ -14,3 +14,4 @@ xploon-project-69954	Takmeel Development	Divine Al Barari
 xploon-project-69983	Elevate Development	Mondrian Al Marjan Beach Recidences - Beach Villa
 xploon-project-69964	Evera Developments	Arche Residence
 xploon-project-69837	Stamn Real Estate Development	Stamn One
+xploon-project-69637	BT Properties	Rayhan
